@@ -1,0 +1,208 @@
+.backupPanel {
+  overflow-wrap: anywhere;
+}
+.backupPanel fieldset {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+}
+.backupPanel fieldset + fieldset {
+  border-top: 1px solid var(--line);
+}
+.backupPanel .sheetBody {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 17px;
+}
+.backupPanel legend {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 0 10px 6px 0;
+}
+.backupChoices {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  margin: 4px 0 11px;
+}
+.backupChoice,
+.backupFile,
+.backupWarning,
+.backupReview h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.backupChoice,
+.backupFile {
+  cursor: pointer;
+  min-height: 42px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #e9e7e4;
+}
+.backupChoices label {
+  padding: 10px;
+  border: 1px solid #3c3835;
+  border-radius: 10px;
+}
+.backupChoices label:has(:checked) {
+  border-color: #8f4e29;
+  background: #21160e;
+}
+.backupChoice input {
+  accent-color: var(--accent);
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  cursor: pointer;
+  scroll-margin-block: 100px;
+}
+.backupPanel small {
+  display: block;
+  margin-top: 3px;
+}
+.backupChoice:has(small) {
+  padding-block: 6px;
+  margin-bottom: 6px;
+}
+.backupChoice + .backupChoice:has(small) {
+  border-top: 1px solid var(--line);
+}
+.backupFile {
+  position: relative;
+  border: 1px dashed #675347;
+  border-radius: 12px;
+  background: #161310;
+  padding: 18px;
+}
+.backupFile svg,
+.backupReview h3 svg {
+  color: var(--accent);
+  font-size: 24px;
+}
+.backupFile:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.backupFile input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.backupPanel .error {
+  scroll-margin-block: 110px;
+}
+.backupPanel footer .btn {
+  white-space: normal;
+  height: auto;
+  min-height: 44px;
+  padding-block: 8px;
+}
+.backupPanel footer .btn.primary {
+  min-width: 0;
+}
+.backupPanel .backupReview h3 {
+  margin: 0 0 4px;
+  font-size: 19px;
+}
+.backupContents {
+  margin: 18px 0 8px;
+  border-block: 1px solid var(--line);
+}
+.backupContents section {
+  padding: 12px 0;
+}
+.backupContents section + section {
+  border-top: 1px solid var(--line);
+}
+.backupContents h4 {
+  margin: 0 0 2px;
+}
+.backupContents p + p {
+  margin-top: 7px;
+}
+.backupContents p small {
+  display: inline;
+}
+.backupReview dl {
+  margin-bottom: 12px;
+}
+.backupReview dl div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 14px;
+  padding-block: 7px;
+}
+.backupReview dd {
+  color: #ffb084;
+  text-align: right;
+  flex-shrink: 0;
+}
+.backupWarning {
+  margin-top: 17px;
+  align-items: start;
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+}
+.backupWarning svg {
+  color: var(--accent);
+  font-size: 22px;
+}
+.backupWarning p:first-child {
+  color: #f7f4f1;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+.backupPanel :where(legend, label, .field, .backupFile span, .fields) {
+  min-width: 0;
+}
+.lab-entry svg {
+  color: var(--accent);
+}
+.backupMenu .btn,
+.zero .backup-restore {
+  white-space: normal;
+  height: auto;
+  min-height: 44px;
+  padding-block: 9px;
+}
+.backupMenu .backupLinks {
+  display: grid;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+}
+.backupLinks svg {
+  color: var(--accent);
+}
+@media (max-width: 1000px) {
+  .overview > .actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}
+@media (max-width: 720px) {
+  .overview > .actions > .lab-entry {
+    flex: 1 0 100%;
+    order: -1;
+  }
+  .backupPanel footer .btn {
+    padding-inline: 10px;
+  }
+  .backupChoices {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .backupPanel .backupReview h3 {
+    font-size: 17px;
+  }
+  .zero .actions {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,3 @@
+# These files are copied into dist and hashed for the offline cache.
+/index.html text eol=lf
+/public/mark.svg text eol=lf

@@ -1,0 +1,20 @@
+{
+  "name": "IdeaProof",
+  "author": "Yediel Cojuc",
+  "path": "/herramientas/ideaproof/",
+  "icon": "/herramientas/ideaproof/icons/icon-512.png",
+  "locales": {
+    "en-CA": {
+      "subtitle": "Side project validator",
+      "description": "Compare up to five ideas, see which assumptions still need evidence and plan a low-cost test over 30 days."
+    },
+    "es-MX": {
+      "subtitle": "Validador de ideas de negocio",
+      "description": "Compara hasta cinco ideas, identifica qué supuestos te falta comprobar y planea una prueba de bajo costo en 30 días."
+    },
+    "fr-CA": {
+      "subtitle": "Validateur d’idées de projet",
+      "description": "Comparez jusqu’à cinq idées, repérez les hypothèses à vérifier et planifiez un essai à peu de frais sur 30 jours."
+    }
+  }
+}

@@ -1,0 +1,189 @@
+.experiments {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  border-top: 1px solid var(--line);
+  padding-block: 20px 5px;
+  scroll-margin-block: 18px;
+}
+.expTop,
+.expEmpty,
+.expButtons,
+.expSaved,
+.expControls,
+.experiments h2,
+.expCheck {
+  display: flex;
+  align-items: center;
+}
+.expTop,
+.expEmpty {
+  justify-content: space-between;
+  gap: 12px;
+}
+.experiments > .expTop,
+.expEmpty,
+.expButtons {
+  flex-wrap: wrap;
+}
+.experiments h2,
+.expButtons,
+.expCheck {
+  gap: 10px;
+}
+.experiments h2 svg {
+  color: var(--accent);
+  font-size: 23px;
+}
+.expSaved {
+  gap: 6px;
+}
+.expEmpty p {
+  flex: 1 1 235px;
+}
+.expPending,
+.expSummary,
+.expHistory,
+.expHistory article,
+.expCaps {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.expSummary {
+  gap: 8px;
+}
+.expSummary .expTop {
+  align-items: start;
+}
+.expSummary h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.expSummary strong {
+  color: #f4f2ef;
+  font-weight: 550;
+}
+.expHistory {
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.expHistory details {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.expHistory summary {
+  font-size: 14px;
+  cursor: pointer;
+  padding: 6px 0;
+}
+.expHistory details[open] summary {
+  margin-bottom: 10px;
+}
+.experiments .textlink {
+  justify-self: start;
+  text-align: left;
+  min-height: 38px;
+}
+.expCheck {
+  align-items: start;
+  font-size: 14px;
+  cursor: pointer;
+  color: #e6e3e0;
+  line-height: 1.5;
+}
+.expCheck small {
+  display: block;
+  margin-top: 4px;
+}
+.expCheck input {
+  accent-color: var(--accent);
+  width: 18px;
+  height: 18px;
+  flex: none;
+  margin: 2px 0 0;
+}
+.expAmounts {
+  align-items: start;
+}
+.experimentForm textarea {
+  field-sizing: content;
+  min-height: 46px;
+}
+.expCaps {
+  margin-top: -10px;
+  gap: 9px;
+}
+.experimentForm fieldset {
+  min-width: 0;
+  border: 0;
+  border-block: 1px solid var(--line);
+  margin: 0;
+  padding: 16px 0;
+}
+.experimentForm legend {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 0 8px 0 0;
+}
+.experimentForm .error {
+  display: block;
+}
+.experimentForm fieldset > .error {
+  margin-top: 8px;
+}
+.experimentForm input[type='date'],
+.experimentForm input[type='time'] {
+  text-align: left;
+  min-height: 46px;
+}
+.experimentForm :is(.field, .inline, .fields, .sheetBody) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.experimentForm .sheetBody {
+  grid-template-columns: minmax(0, 1fr);
+}
+.experiments .btn,
+.experimentForm .btn,
+.expConfirm .btn {
+  white-space: normal;
+  min-height: 44px;
+  height: auto;
+  padding-block: 9px;
+}
+.expConfirm {
+  flex-wrap: wrap;
+}
+@media (max-width: 680px) {
+  .expEmpty .btn,
+  .expButtons .btn {
+    width: 100%;
+  }
+  .expTop {
+    gap: 6px;
+  }
+  .expControls .icon {
+    width: 36px;
+  }
+  .expSummary h3 {
+    font-size: 16px;
+  }
+  .experimentForm fieldset .field {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 45%);
+    align-items: center;
+  }
+  .experimentForm fieldset select {
+    padding-inline: 8px;
+  }
+  .experimentForm .fields.three {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+  }
+  .experimentForm footer .btn,
+  .expConfirm .btn {
+    padding-inline: 11px;
+  }
+}
