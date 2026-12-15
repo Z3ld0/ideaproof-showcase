@@ -135,7 +135,7 @@ export function calendarFile({
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Yediel Cojuc//IdeaProof//EN',
+    'PRODID:-//YC - Z3ld0//IdeaProof//EN',
     'CALSCALE:GREGORIAN',
     'BEGIN:VEVENT',
     `UID:${createUid()}`,

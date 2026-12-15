@@ -1,26 +1,34 @@
 # IdeaProof
 
-Give a business idea a small test before making a big commitment.
+**English** · [Español](README.es.md) · [Français](README.fr.md)
 
-[Open IdeaProof](https://www.ycojuc.dev/herramientas/ideaproof/) · [Portfolio](https://www.ycojuc.dev/)
+**Test a business idea before committing time and money.**
 
-Compare ideas, record evidence, and choose a test you can run within your time and budget.
+Compare opportunities, design a small experiment, and make the next decision using evidence.
+
+[Open the app](https://www.ycojuc.dev/herramientas/ideaproof/)
+
+![IdeaProof | Sample workspace](docs/preview.png)
 
 ## What it does
 
-- Score ideas with adjustable criteria and distinguish confidence from score.
-- Compare pricing, fees, and break-even across sales channels.
-- Record an experiment and its result without confusing evidence with a forecast.
+- Compare up to five ideas with adjustable criteria.
+- Model pricing, fees and break-even by sales channel.
+- Record experiment results separately from your forecasts.
 
-## Try it locally
+## Run locally
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Run `npm test` for automated tests or `npm run build` for a static build. The installed web app supports offline use after setup. The interface is available in English, Español and Français, with separate ISO currency choices.
+Verify with `npm test` and `npm run build`.
 
-**Your data stays on your device.** No account or bank connection is required. Local records are optional; encrypted backup files are exported only when you choose.
+## Privacy
 
-Maintained by [Yediel Cojuc](https://www.ycojuc.dev/).
+Inputs stay on your device. No account, bank connection or analytics. The app works offline after its first load.
+
+## Author
+
+Copyright © 2026 [YC - Z3ld0](https://www.ycojuc.dev/).

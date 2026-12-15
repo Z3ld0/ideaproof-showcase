@@ -517,7 +517,7 @@ function App() {
       </main>
       <footer className={'wrap bottom' + (idea && !isPlan ? ' withQuick' : '')}>
         <span className="signature" lang="en-CA">
-          Made by <a href="https://www.ycojuc.dev/">Yediel Cojuc</a> · Z3ld0 ·{' '}
+          Made by <a href="https://www.ycojuc.dev/">YC - Z3ld0</a> ·{' '}
           {year}
         </span>
         <button onClick={() => setDialog('help')}>

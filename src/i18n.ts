@@ -265,7 +265,7 @@ const words = {
     'Tu trabajo se queda en esta pestaña hasta que la cierres o recargues. Desde el plan de 30 días puedes activar el guardado en este navegador o exportar una copia.',
     'Votre travail reste dans cet onglet jusqu’à sa fermeture ou son rechargement. Dans le plan de 30 jours, vous pouvez activer l’enregistrement dans ce navigateur ou exporter une copie.',
   ],
-  by: ['By Yediel Cojuc', 'Por Yediel Cojuc', 'Par Yediel Cojuc'],
+  by: ['By YC - Z3ld0', 'Por YC - Z3ld0', 'Par YC - Z3ld0'],
   install: ['Install IdeaProof', 'Instalar IdeaProof', 'Installer IdeaProof'],
   ios: [
     'On iPhone, open this page in Safari. Tap Share, then Add to Home Screen and Add.',
