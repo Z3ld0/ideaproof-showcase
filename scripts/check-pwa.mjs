@@ -5,9 +5,9 @@ import path from 'node:path'
 
 const DEFAULT_BASE_PATH = '/herramientas/ideaproof/'
 const EXPECTED_NAMES = {
-  'en-CA': 'Side project validator by Yediel Cojuc',
-  'es-MX': 'Validador de ideas de negocio de Yediel Cojuc',
-  'fr-CA': 'Validateur d’idées de projet par Yediel Cojuc',
+  'en-CA': 'Side project validator by Yedi Cojuc',
+  'es-MX': 'Validador de ideas de negocio de Yedi Cojuc',
+  'fr-CA': 'Validateur d’idées de projet par Yedi Cojuc',
 }
 const EXPECTED_ICONS = [
   ['icon-192.png', 192],

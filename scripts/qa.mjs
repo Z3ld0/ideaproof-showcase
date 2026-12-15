@@ -92,7 +92,7 @@ async function signature(page) {
   const footer = page.locator('.signature')
   assert.equal(
     await footer.innerText(),
-    'Made by Yediel Cojuc · Z3ld0 · ' + year,
+    'Made by Yedi Cojuc · Z3ld0 · ' + year,
   )
   assert.equal(
     await footer.locator('a').getAttribute('href'),
